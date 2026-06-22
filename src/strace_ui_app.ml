@@ -1369,7 +1369,7 @@ let app
   ~dimensions
   ~(model_var : Model.t Bonsai.Expert.Var.t)
   ~(exit : (int -> unit Effect.t) Bonsai.t)
-  (local_ graph)
+  (graph)
   =
   let model = Bonsai.Expert.Var.value model_var in
   let theme =

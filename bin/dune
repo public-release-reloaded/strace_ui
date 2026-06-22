@@ -1,7 +1,5 @@
+; disabled: requires internal unreleased packages
 (executables
- (modes byte exe)
  (names main)
  (public_names strace-ui)
- (libraries core_unix.command_unix core strace_ui)
- (preprocess
-  (pps ppx_jane bonsai.ppx_bonsai)))
+ (enabled_if false))
