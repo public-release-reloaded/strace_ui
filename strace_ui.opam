@@ -12,17 +12,17 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "bonsai"
-  "bonsai_term"
-  "bonsai_term_components"
-  "core"
-  "core_unix"
-  "ppx_jane"
-  "re2"
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "bonsai" {>= "v0.18~" & < "v0.19~"}
+  "bonsai_term" {>= "v0.18~" & < "v0.19~"}
+  "bonsai_term_components" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "re2" {>= "v0.18~" & < "v0.19~"}
   "vec"
   "angstrom" {>= "0.16.1"}
-  "dune"                   {>= "3.17.0"}
+  "dune" {>= "3.17.0"}
   "notty-community" {>= "0.2.4"}
 ]
 available: arch != "x86_32"
